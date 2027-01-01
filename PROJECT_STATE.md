@@ -73,7 +73,7 @@
   - בהתאם לרישום, ניתן כעת לשקול פתיחת חשבון מפתח ב-Google Play Console כ-"Organization" (קודם הומלץ "Individual" בהיעדר עוסק רשום).
 
 ## Current Focus
-**1.1.2027:** מדיניות הפרטיות של Kosmofile (עברית, אנגלית, רוסית) ב-`kosmofile/`, כתובת: https://vplusstudio.app/kosmofile/privacy (`#he`, `#en`, `#ru`). המקור הוא קובצי `privacy-*.md`; אחרי שינוי מריצים `python3 kosmofile/build.py`. הטקסט והכתובת אושרו על ידי Ron.
+**1.1.2027:** מדיניות הפרטיות של Kosmofile (עברית, אנגלית, רוסית) ב-`kosmofile/`, כתובת: https://vplusstudio.app/kosmofile/privacy (`#he`, `#en`, `#ru`; אחרת לפי שפת הדפדפן, בלי תפריט שפות, לבקשת Ron). המקור הוא קובצי `privacy-*.md`; אחרי שינוי מריצים `python3 kosmofile/build.py`. הטקסט והכתובת אושרו על ידי Ron.
 
 **12.11.2026:** מסמכי הפרטיות והעוגיות עודכנו בענף `ccr-50de114d-jprvs6` (Web Analytics, אחסון, בלי PLACEHOLDER). אחרי המיזוג: לבדוק בטלפון את `/docs/legal/privacy-policy.html` ואת הגרסה האנגלית.
 
