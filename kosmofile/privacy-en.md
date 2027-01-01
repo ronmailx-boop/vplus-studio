@@ -14,7 +14,7 @@ Kosmofile is a file manager for Android by Vplus Studio. This page explains what
 
 ## What is kept on your phone
 
-- **Settings:** text size, colors, sort order, favorites, and how many free tries of Pro you have used.
+- **Settings:** text size, colors, sort order, favorites, and whether you have bought Pro.
 - **Temporary copies:** small previews of pictures, and files opened from inside an archive.
 - **The trash:** deleted files stay on your phone for 30 days and are then deleted for good. You can empty the trash at any time.
 
